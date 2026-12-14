@@ -24,4 +24,6 @@ Gem::Specification.new do |s|
   s.add_runtime_dependency 'pedicel'
   s.add_runtime_dependency 'thor'
   s.add_runtime_dependency 'base64'
+  s.add_runtime_dependency 'bigdecimal'
+  s.add_runtime_dependency 'logger'
 end
